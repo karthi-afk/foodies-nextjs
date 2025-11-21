@@ -1,0 +1,131 @@
+"this project explain totaly how to make routing using and creating routing folder with nexted folder "
+
+
+"second thing is file folder using the the dynamically add the link using next Link component
+
+like 
+
+<p><Link href="/meals">Meals</Link></p>
+<p><Link href="/meals/share">Meals</Link></p>
+<p><Link href="/community">Community</Link></p>
+
+href="/meals"
+ href="/meals/share"
+  href="/community"
+
+totally aboue href name we should take as it is our file folder name other wise don't take any other name here 
+  "
+
+importent thing 
+
+"creating a dynamic routing file folder like
+
+ mealse folder inside  if i want to create dynamically file folder that should be in [] inside file name
+
+  [mealSlug] this is our file folder dynamically createing way 
+
+  //localhost:3000/meals/somthing or abc or karthik or any thing name 
+  
+  above ofter give meals name anything that shoud be dynamic name it means our mealsSlug changing value any thing type ofter meanls that display our mealslug inside page only
+
+   running like this
+
+"
+
+
+"access image logo we should put ".src"
+ <img src={logoImg.src} alt="A plate with food on it" />"
+
+
+ "using the installation of tailwind css for design our web page and most attractive    
+ 
+ NEXT.js has some css modul style and using there or using utility function using tailwind css "
+
+ "next has <Image> component has lots of props and somthing rules are there it has some in built component importing from next/image
+  we don't use the .src whener acessing the Image component from the next js"
+
+
+  "we have to acess css component property and values access like classes["header-background"] follow this rules only 
+
+
+  "one thing in next js app we reffering global css file not needed any file like module.css
+   if we taking our own css file i should mention filename.module.css  like this case sensitive"\
+  
+
+  "in images folder image-slidshow image that file folder it it logic images will change every five seconds in webpages that main thing shold follow it "
+
+
+
+  main interview questions
+
+  "header component or header with all file  are note executed in browser like console if put console.log('exicuting not shows') not shows in the browser it alway execute in ther server like in our terminal show get executing only not any where 
+ " we can see in terminal we can called as server sid components"
+
+
+ "hooks are not availale in serverside code 
+  "use client" for client component rendering 
+  component that are pre rendered on the server but then also potentially on the client opt-in via "use client"  directive main advantages is "client-side interactivity"  "
+
+
+  "next js gives path hooks like  const path =  usePathname(); using this path accessing that hook it from next/navigation hooks
+  like this access               className={path.startsWith('/meals')}
+
+  "is using any usehook i should use "use client" ;
+
+"in setting image we used insted of width={} hieght={} use only "fill" props we used we don't no width and hieght exactly thats why we used "fill" in next js app
+  <Image src={image} alt={title} fill /> "
+
+
+
+  "for data base install and create database 
+      " npm install better-sqlite3"
+
+      better-sqlite3": "^12.4.1",
+
+      create database "initdb.js " ready made database 
+
+      database running commonds like n
+
+       "node initdb.js"
+
+       database lib file folder used 
+
+       used  the asynchronous function with wait 
+
+        used getMeals() fetching the data from the databsee "
+
+                     "making css using "
+"we reffering global css inbuild directly reffered like 
+    classes="active"
+"if we reffering our own css file 
+    classes={classes.active}
+ 
+
+ " component-meals-image picker file most importent file uploading logic here "    
+      <input type="file" id="image" accept="image/png, image/jpeg" name="image"/> this is file uploading system input "
+
+
+  "  function shareMeal(){
+    'use server'
+  }
+  
+    "this is creates server side code action and make and server side code in next js
+     action={shareMeal}"
+
+
+     "npm install slugify xss"  stored here only 
+
+
+     const [state,formAction] = useFormState(shareMeal,{message:null});
+   here useFormstate passes the 2 parameter that parameter should be one is initial and other one is update  param
+
+
+   "471 main video make stored the file folder in cloud not locally "
+
+   "if i used installed old oversions in using nextjs.org  better 
+
+      
+
+
+
+
